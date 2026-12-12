@@ -3,6 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Ryo Sakai, machine learning engineer. Selected work in market modeling, computer graphics and collaborative software.">
+  <meta property="og:title" content="Ryo Sakai — Machine Learning Engineer">
+  <meta property="og:description" content="Research and engineering case studies, from time series to skeletal animation.">
+  <meta property="og:url" content="https://ryo2003.github.io/">
   <title>Ryo Sakai — Machine Learning Engineer</title>
   <link rel="icon" href="assets/favicon.svg">
   <link rel="stylesheet" href="styles.css">
@@ -74,9 +78,10 @@
         <small>Isaac Gym · PyTorch · Reinforcement learning</small>
       </details>
       <details>
-        <summary>Financial market regime detection</summary>
-        <p>I used returns, volatility and correlations across more than 100 financial instruments to identify shifts in market conditions. I tested how portfolio allocations based on those signals performed on unseen data.</p>
-        <small>Hidden Markov models · Statistical jump models</small>
+        <summary>Market regime detection</summary>
+        <p>Can a market state learned from historical prices improve allocation on unseen dates? I separated two questions. Can the model identify persistent states, and does acting on them help after trading costs?</p>
+        <small>Python · NumPy · scikit-learn</small>
+        <a href="https://github.com/ryo2003/market-regime-study">Read the case study ↗</a>
       </details>
       <details>
         <summary>Product descriptions and catalog images</summary>
@@ -90,9 +95,21 @@
         <small>Python · OpenAI embeddings · Streamlit</small>
       </details>
       <details>
+        <summary>Learning Hub</summary>
+        <p>Two people studying together need to see each other’s progress while keeping their study space private. I designed the database to enforce membership and keep completion records separate for each learner.</p>
+        <small>Next.js · Supabase · Playwright</small>
+        <a href="https://github.com/ryo2003/learning-hub-study">Read the case study ↗</a>
+      </details>
+      <details>
+        <summary>Skeletal animation</summary>
+        <p>When an elbow bends, vertices near the joint should follow both bones. In this coursework project I implemented linear blend skinning to deform a mesh from a skeleton pose.</p>
+        <small>C++ · OpenGL · GLM</small>
+        <a href="https://github.com/ryo2003/skeletal-animation-study">Read the case study ↗</a>
+      </details>
+      <details>
         <summary>Image to Music</summary>
-        <p>I built a web app that turns a photo into a playlist. It combines visual information from Google Cloud Vision with language models to suggest music that fits the image.</p>
-        <small>React · Django · Google Cloud Vision</small>
+        <p>I built a web app that turns a photo into a playlist. The Streamlit prototype uses a vision model to suggest genres and audio features. You can adjust the features before requesting Spotify recommendations.</p>
+        <small>Python · Streamlit · OpenAI · Spotify</small>
         <a href="https://github.com/ryo2003/image-to-music">View on GitHub ↗</a>
       </details>
     </div>
