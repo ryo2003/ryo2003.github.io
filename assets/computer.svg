@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 190" shape-rendering="crispEdges">
+<defs>
+ <pattern id="keys" width="8" height="7" patternUnits="userSpaceOnUse">
+ <path fill="#ba8565" d="M0 0h7v6H0z"/><path fill="#fff0cd" d="M0 0h7v4H0z"/>
+ </pattern>
+ <pattern id="vents" width="24" height="4" patternUnits="userSpaceOnUse"><path fill="#070c59" d="M0 0h24v2H0z"/></pattern>
+</defs>
+<!-- cable -->
+<path fill="none" stroke="#121335" stroke-width="1.7" d="M177 107l15 5v9l-25 15v10l12 4v7l-14 9"/>
+<path fill="#101681" d="M60 128l85 25 33-19v-12L60 100z"/>
+<path fill="#3658ff" d="M55 43l36-20 91 26-36 20z"/>
+<path fill="#101caf" d="M146 69l36-20v86l-36 20z"/>
+<g transform="translate(146 69) skewY(-29)">
+<path fill="#172bd2" d="M0 0h36v59H0z"/>
+<path fill="url(#vents)" d="M7 12h22v19H7zM8 64h20v11H8z"/>
+<path fill="#070d86" d="M0 57h36v2H0z"/>
+</g>
+<g transform="translate(55 43) skewY(16)">
+<path fill="#233ff6" d="M0 0h91v86H0z"/>
+<path fill="#557bff" d="M0 0h91v2H2v54H0z"/>
+<path fill="#1221bc" d="M0 55h91v4H0zM0 83h91v3H0z"/>
+<path fill="#5175ff" d="M0 59h91v1H0zM6 6h79v45H6z"/>
+<path fill="#0a135e" d="M6 5h79v44H6zM49 68h33v3H49zM10 67h11v10H10z"/>
+<path fill="#ff7654" d="M11 68h8v6h-8z"/>
+<path fill="#ffdf9e" d="M11 68h8v2h-8zM78 74h4v2h-4z"/>
+</g>
+<!-- keyboard -->
+<path fill="#1020b2" d="M5 151l36-23 94 27v7l-36 22-94-27z"/>
+<path fill="#3150ff" d="M5 151l36-23 94 27-36 22z"/>
+<g transform="matrix(1 .286 -1.18 .72 42 131)">
+<path fill="#08116b" d="M-1 -1h89v29H-1z"/>
+<path fill="url(#keys)" d="M0 0h88v27H0z"/>
+<path fill="#fff0cd" d="M16 21h39v4H16z"/>
+<path fill="#ff895c" d="M80 0h7v4h-7z"/>
+</g>
+<path fill="#101bb3" d="M137 175l18-12 17 5v7l-18 11-17-5z"/>
+<path fill="#ffebc4" d="M137 175l18-12 17 5-18 11z"/>
+<path stroke="#302355" d="M149 167l16 5m-2-7-7 4"/>
+</svg>

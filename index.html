@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ryo Sakai — Machine Learning Engineer</title>
+  <link rel="icon" href="assets/favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body id="top">
+<header>
+  <a class="brand" href="#top">Ryo Sakai</a>
+  <nav aria-label="Main"><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+</header>
+<main>
+  <section class="hero" aria-label="Introduction">
+    <div class="intro">
+      <h1>Ryo Sakai</h1>
+      <p class="label">Machine Learning Engineer</p>
+    </div>
+    <div class="scene" role="img" aria-label="A tiny pixel character sitting on a blue computer overlooking a sunset on its screen">
+      <img src="assets/computer.svg" alt="">
+      <img class="character" src="assets/character.svg" alt="">
+      <svg class="monitor" viewBox="0 0 200 190" data-scene="sunset" aria-hidden="true">
+        <defs>
+          <linearGradient id="sky" x2="0" y2="1">
+            <stop stop-color="var(--sky)"/><stop offset="1" stop-color="var(--horizon)"/>
+          </linearGradient>
+          <g id="landscape">
+            <path fill="url(#sky)" d="M0 0h71v38H0z"/>
+            <circle cx="36" cy="23" r="9" fill="#fff0a5"/>
+            <path fill="var(--sea)" d="M0 22h71v16H0z"/>
+            <path class="glints" stroke="#ffcd95" d="M27 23h18m-14 2h12m-19 2h9m3 0h10m-16 3h11m-14 3h6m4 0h6m-10 3h4"/>
+          </g>
+        </defs>
+        <g transform="translate(55 43) skewY(16) translate(10 8)" fill="#fff2d8">
+          <use class="sunset" href="#landscape"/>
+          <g class="work">
+            <path fill="#3657df" d="M0 0h71v7H0zM0 7h11v31H0z"/>
+            <path stroke="#ff976f" stroke-width="2" d="M16 12h11m-6 6h13m-13 6h6"/>
+            <path stroke="#ffe8c2" stroke-width="2" d="M30 12h20m-13 6h19m-26 6h12m-26 6h14"/>
+            <path class="cursor" d="M32 28h2v5h-2z"/>
+          </g>
+          <g class="experience">
+            <path stroke="#749aff" stroke-width="2" d="M6 29h15V19h15V9h28" fill="none"/>
+            <path d="M4 27h5v5H4zM19 17h5v5h-5zM34 7h5v5h-5z"/>
+            <circle class="milestone" cx="62" cy="9" r="4" fill="#ff976f"/>
+          </g>
+          <g class="research" transform="translate(35.5 19)">
+            <g class="orbit" fill="none" stroke="#93bdff">
+              <ellipse rx="17" ry="6"/>
+              <ellipse rx="17" ry="6" transform="rotate(60)"/>
+              <ellipse rx="17" ry="6" transform="rotate(120)"/>
+              <circle cx="17" r="2" fill="#fff2d8"/>
+            </g>
+            <circle r="3" fill="#ff976f"/>
+          </g>
+        </g>
+      </svg>
+    </div>
+    <nav class="index" aria-label="Portfolio">
+      <a href="#work"><span>01</span>Selected work</a>
+      <a href="#experience"><span>02</span>Experience</a>
+      <a href="#research"><span>03</span>Research</a>
+    </nav>
+  </section>
+  <section id="work">
+    <h2>Selected work</h2>
+    <div>
+      <details open>
+        <summary>Humanoid motion generation</summary>
+        <p>To give simulated hands more control over objects, I extended an imitation learning system to let individual fingers move. I also designed a transformer policy for learning multiple movements.</p>
+        <small>Isaac Gym · PyTorch · Reinforcement learning</small>
+      </details>
+      <details>
+        <summary>Financial market regime detection</summary>
+        <p>I used returns, volatility and correlations across more than 100 financial instruments to identify shifts in market conditions. I tested how portfolio allocations based on those signals performed on unseen data.</p>
+        <small>Hidden Markov models · Statistical jump models</small>
+      </details>
+      <details>
+        <summary>Product descriptions and catalog images</summary>
+        <p>At Mercari, I built a pipeline that uses Gemini Flash to generate product descriptions and writes them to a database.</p>
+        <p>In a separate proof of concept, I showed how open-source tools could turn sellers’ photos of Pokémon cards into standardized catalog images. The goal was to explore an alternative to third-party image providers.</p>
+        <small>Gemini Flash · Computer vision</small>
+      </details>
+      <details>
+        <summary>Enterprise knowledge retrieval</summary>
+        <p>I built a search tool that lets people ask questions across Google Docs and Slides. I split documents into passages, indexed their embeddings and built a Streamlit interface for exploring the results.</p>
+        <small>Python · OpenAI embeddings · Streamlit</small>
+      </details>
+      <details>
+        <summary>Image to Music</summary>
+        <p>I built a web app that turns a photo into a playlist. It combines visual information from Google Cloud Vision with language models to suggest music that fits the image.</p>
+        <small>React · Django · Google Cloud Vision</small>
+        <a href="https://github.com/ryo2003/image-to-music">View on GitHub ↗</a>
+      </details>
+    </div>
+  </section>
+  <section id="experience">
+    <h2>Experience</h2>
+    <div class="timeline">
+      <article>
+        <small>Jul 2026 – Aug 2026</small>
+        <h3>Mercari</h3>
+        <h4>Machine Learning Engineer Intern</h4>
+        <p>I automated product description generation with Gemini Flash and prototyped an open-source approach to creating catalog images from product photos.</p>
+      </article>
+      <article>
+        <small>Oct 2025 – Jun 2026</small>
+        <h3>Rothenberg Wealth Strategies</h3>
+        <h4>AI/ML Quantitative Research Intern</h4>
+        <p>I built market regime models and a backtesting framework. I trained each model using only data available at the time and tracked drawdowns, turnover and risk-adjusted returns.</p>
+      </article>
+      <article>
+        <small>Jan 2026 – Mar 2026</small>
+        <h3>Glint Lab</h3>
+        <h4>LLM Application Developer Intern</h4>
+        <p>I deployed a document search system and improved the relevance of its results by testing different embeddings, passage lengths and prompts.</p>
+      </article>
+      <article>
+        <small>Jun 2023 – Jun 2026</small>
+        <h3>UC San Diego ITS</h3>
+        <h4>Software Engineering &amp; Data Integration</h4>
+        <p>I redesigned Airflow pipelines and development tools, cutting development time by 20%. This work earned the Creative/Innovative Solutions Award.</p>
+      </article>
+      <article>
+        <small>Aug 2024 – Sep 2024</small>
+        <h3>Otsuka Corporation</h3>
+        <h4>ML Systems Intern</h4>
+        <p>I built an enterprise search system with GPT-4, Llama 3 and MongoDB. Tuning embeddings, reformulating queries and adjusting rankings improved retrieval accuracy by 25%.</p>
+      </article>
+    </div>
+  </section>
+  <section id="research">
+    <h2>Research</h2>
+    <div class="timeline">
+      <article>
+        <small>Jun 2025 – Sep 2025</small>
+        <h3>University of Hong Kong</h3>
+        <h4>Reinforcement learning</h4>
+        <p>I studied how simulated humanoids learn to interact with objects. I adjusted reward functions and corrected inconsistencies in what the agent could observe to stabilize training.</p>
+      </article>
+      <article>
+        <small>Jun 2024 – Sep 2024</small>
+        <h3>University of Tokyo</h3>
+        <h4>Unsupervised learning</h4>
+        <p>I compared UMAP, t-SNE and Laplacian Eigenmaps and explored whether stochastic methods could reduce the time needed to compute lower-dimensional representations.</p>
+      </article>
+      <article>
+        <small>Jun 2023 – Sep 2023</small>
+        <h3>UC San Diego</h3>
+        <h4>Combinatorics research assistant</h4>
+        <p>I worked with Professor Jonathan Novak and two graduate students on a research paper in combinatorics.</p>
+      </article>
+    </div>
+  </section>
+  <section id="about">
+    <h2>About</h2>
+    <div>
+      <p>I’m Ryo, a machine learning engineer. I like working on problems where I can follow an idea from the mathematics behind a model to the software people use.</p>
+      <p>I graduated from UC San Diego in June 2026 with a B.S. in Mathematics–Computer Science.</p>
+    </div>
+  </section>
+  <section id="contact">
+    <h2>Contact</h2>
+    <div>
+      <a href="https://www.linkedin.com/in/ryo-sakai-667597255/">LinkedIn ↗</a>
+      <a href="https://github.com/ryo2003">GitHub ↗</a>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </section>
+</main>
+</body>
+</html>
