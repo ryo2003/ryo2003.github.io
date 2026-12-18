@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="機械学習エンジニア、酒井 瞭のポートフォリオ。金融時系列モデリング、コンピュータグラフィックス、共同学習アプリなどの開発実績を紹介します。">
+  <meta property="og:title" content="酒井 瞭 — 機械学習エンジニア">
+  <meta property="og:description" content="時系列分析からスケルタルアニメーションまで、開発と研究の事例を紹介します。">
+  <meta property="og:url" content="https://ryo2003.github.io/ja/">
+  <title>酒井 瞭 — 機械学習エンジニア</title>
+  <link rel="icon" href="../assets/favicon.svg">
+  <link rel="stylesheet" href="../styles.css">
+  <script defer src="../script.js"></script>
+  <link rel="alternate" hreflang="en" href="https://ryo2003.github.io/">
+  <link rel="alternate" hreflang="ja" href="https://ryo2003.github.io/ja/">
+</head>
+<body id="top">
+<header>
+  <a class="brand" href="#top">酒井 瞭</a>
+  <nav aria-label="メインナビゲーション"><a href="#work">開発</a><a href="#about">自己紹介</a><a href="#contact">連絡先</a><a class="language" href="../" lang="en" hreflang="en">English</a></nav>
+</header>
+<main>
+  <section class="hero" aria-label="イントロダクション">
+    <div class="intro">
+      <h1>酒井 瞭</h1>
+      <p class="label">機械学習エンジニア</p>
+    </div>
+    <div class="scene" role="img" aria-label="夕日が映る青いコンピュータの上に座る、小さなドット絵のキャラクター">
+      <img src="../assets/computer.svg" alt="">
+      <img class="character" src="../assets/character.svg" alt="">
+      <svg class="monitor" viewBox="0 0 200 190" data-scene="sunset" aria-hidden="true">
+        <defs>
+          <linearGradient id="sky" x2="0" y2="1">
+            <stop stop-color="var(--sky)"/><stop offset="1" stop-color="var(--horizon)"/>
+          </linearGradient>
+          <g id="landscape">
+            <path fill="url(#sky)" d="M0 0h71v38H0z"/>
+            <circle cx="36" cy="23" r="9" fill="#fff0a5"/>
+            <path fill="var(--sea)" d="M0 22h71v16H0z"/>
+            <path class="glints" stroke="#ffcd95" d="M27 23h18m-14 2h12m-19 2h9m3 0h10m-16 3h11m-14 3h6m4 0h6m-10 3h4"/>
+          </g>
+        </defs>
+        <g transform="translate(55 43) skewY(16) translate(10 8)" fill="#fff2d8">
+          <use class="sunset" href="#landscape"/>
+          <g class="work">
+            <path fill="#3657df" d="M0 0h71v7H0zM0 7h11v31H0z"/>
+            <path stroke="#ff976f" stroke-width="2" d="M16 12h11m-6 6h13m-13 6h6"/>
+            <path stroke="#ffe8c2" stroke-width="2" d="M30 12h20m-13 6h19m-26 6h12m-26 6h14"/>
+            <path class="cursor" d="M32 28h2v5h-2z"/>
+          </g>
+          <g class="experience">
+            <path stroke="#749aff" stroke-width="2" d="M6 29h15V19h15V9h28" fill="none"/>
+            <path d="M4 27h5v5H4zM19 17h5v5h-5zM34 7h5v5h-5z"/>
+            <circle class="milestone" cx="62" cy="9" r="4" fill="#ff976f"/>
+          </g>
+          <g class="research" transform="translate(35.5 19)">
+            <g class="orbit" fill="none" stroke="#93bdff">
+              <ellipse rx="17" ry="6"/>
+              <ellipse rx="17" ry="6" transform="rotate(60)"/>
+              <ellipse rx="17" ry="6" transform="rotate(120)"/>
+              <circle cx="17" r="2" fill="#fff2d8"/>
+            </g>
+            <circle r="3" fill="#ff976f"/>
+          </g>
+        </g>
+      </svg>
+    </div>
+    <nav class="index" aria-label="ポートフォリオ">
+      <a href="#work"><span>01</span>開発実績</a>
+      <a href="#experience"><span>02</span>職務経験</a>
+      <a href="#research"><span>03</span>研究経験</a>
+    </nav>
+  </section>
+  <section id="work">
+    <h2>開発実績</h2>
+    <div>
+      <details open>
+        <summary>ヒューマノイドの動作生成</summary>
+        <p>シミュレーション上で物体を細かく操作できるよう、指を1本ずつ動かせるように模倣学習システムを拡張しました。また、複数の動作を学習するTransformerベースの方策を設計しました。</p>
+        <small>Isaac Gym · PyTorch · 強化学習</small>
+      </details>
+      <details>
+        <summary>市場レジームの推定</summary>
+        <p>過去の価格データから推定した相場局面を使って、学習に使っていない期間の資産配分を改善できるか検証しました。モデルが一定期間続く局面を識別できるかと、その推定を使った運用が取引コスト控除後も有効かを個別に評価しました。</p>
+        <small>Python · NumPy · scikit-learn</small>
+        <a href="https://github.com/ryo2003/market-regime-study">開発事例を読む（英語） ↗</a>
+      </details>
+      <details>
+        <summary>商品説明文とカタログ画像の生成</summary>
+        <p>メルカリでは、Gemini Flashで商品説明文を生成し、データベースに保存するパイプラインを開発しました。</p>
+        <p>別の技術検証では、出品者が撮影したポケモンカードの写真から、統一形式のカタログ画像を作成する仕組みをオープンソースのツールで試作しました。外部の画像提供サービスに代わる手段を検討するための取り組みです。</p>
+        <small>Gemini Flash · コンピュータビジョン</small>
+      </details>
+      <details>
+        <summary>社内文書検索</summary>
+        <p>Googleドキュメントとスライドを横断して質問できる検索ツールを開発しました。文書を短い段落に分割して埋め込みベクトルを索引化し、Streamlitで検索結果を確認できる画面を作りました。</p>
+        <small>Python · OpenAIの埋め込みモデル · Streamlit</small>
+      </details>
+      <details>
+        <summary>Learning Hub</summary>
+        <p>2人で使える学習アプリです。学習スペースはメンバーだけが閲覧でき、互いの進捗を確認できるよう、完了記録を利用者ごとに管理するデータベースを設計しました。</p>
+        <small>Next.js · Supabase · Playwright</small>
+        <a href="https://github.com/ryo2003/learning-hub-study">開発事例を読む（英語） ↗</a>
+      </details>
+      <details>
+        <summary>スケルタルアニメーション</summary>
+        <p>肘を曲げたとき、関節付近の頂点は上腕と前腕の両方の動きに追従します。授業のプロジェクトで、骨格の姿勢に合わせてメッシュを変形させる線形ブレンドスキニングを実装しました。</p>
+        <small>C++ · OpenGL · GLM</small>
+        <a href="https://github.com/ryo2003/skeletal-animation-study">開発事例を読む（英語） ↗</a>
+      </details>
+      <details>
+        <summary>Image to Music</summary>
+        <p>写真をもとにプレイリストを作るWebアプリを開発しました。Streamlitで作った試作版では、画像認識モデルが音楽ジャンルや音響特徴量を提案します。利用者は特徴量を調整したうえで、Spotifyからおすすめの曲を取得できます。</p>
+        <small>Python · Streamlit · OpenAI · Spotify</small>
+        <a href="https://github.com/ryo2003/image-to-music">GitHubで見る ↗</a>
+      </details>
+    </div>
+  </section>
+  <section id="experience">
+    <h2>職務経験</h2>
+    <div class="timeline">
+      <article>
+        <small>2026年7月〜8月</small>
+        <h3>メルカリ</h3>
+        <h4>機械学習エンジニアインターン</h4>
+        <p>Gemini Flashを使って商品説明文の生成を自動化しました。また、出品写真からカタログ画像を作る仕組みをオープンソースのツールで試作しました。</p>
+      </article>
+      <article>
+        <small>2025年10月〜2026年6月</small>
+        <h3>Rothenberg Wealth Strategies</h3>
+        <h4>AI・機械学習を用いたクオンツリサーチインターン</h4>
+        <p>市場レジームの推定モデルとバックテスト基盤を開発しました。各時点で取得可能だったデータだけでモデルを学習し、ドローダウン、売買回転率、リスク調整後リターンを評価しました。</p>
+      </article>
+      <article>
+        <small>2026年1月〜3月</small>
+        <h3>Glint Lab</h3>
+        <h4>LLMアプリケーション開発インターン</h4>
+        <p>文書検索システムをデプロイしました。埋め込みモデル、文書の分割長、プロンプトを比較検証し、検索結果の関連性を改善しました。</p>
+      </article>
+      <article>
+        <small>2023年6月〜2026年6月</small>
+        <h3>UC San Diego ITS</h3>
+        <h4>ソフトウェア開発・データ統合</h4>
+        <p>Airflowのデータパイプラインと開発ツールを再設計し、開発時間を20%短縮しました。この取り組みでCreative/Innovative Solutions Awardを受賞しました。</p>
+      </article>
+      <article>
+        <small>2024年8月〜9月</small>
+        <h3>大塚商会</h3>
+        <h4>機械学習システム開発インターン</h4>
+        <p>GPT-4、Llama 3、MongoDBを用いて社内検索システムを構築しました。埋め込みの調整、検索クエリの書き換え、順位付けの改善により、検索精度を25%向上させました。</p>
+      </article>
+    </div>
+  </section>
+  <section id="research">
+    <h2>研究経験</h2>
+    <div class="timeline">
+      <article>
+        <small>2025年6月〜9月</small>
+        <h3>香港大学</h3>
+        <h4>強化学習</h4>
+        <p>シミュレーション上のヒューマノイドが物体の操作を学習する仕組みを研究しました。報酬関数の調整とエージェントの観測情報の不整合の修正により、学習を安定化させました。</p>
+      </article>
+      <article>
+        <small>2024年6月〜9月</small>
+        <h3>東京大学</h3>
+        <h4>教師なし学習</h4>
+        <p>UMAP、t-SNE、Laplacian Eigenmapsを比較し、確率的な手法で低次元表現の計算時間を短縮できるか検討しました。</p>
+      </article>
+      <article>
+        <small>2023年6月〜9月</small>
+        <h3>UC San Diego</h3>
+        <h4>組合せ論のリサーチアシスタント</h4>
+        <p>Jonathan Novak教授と大学院生2名とともに、組合せ論の研究論文に取り組みました。</p>
+      </article>
+    </div>
+  </section>
+  <section id="about">
+    <h2>自己紹介</h2>
+    <div>
+      <p>機械学習エンジニアの酒井 瞭です。モデルの背後にある数学から、実際に使われるソフトウェアの実装まで、一貫して取り組むことが好きです。</p>
+      <p>2026年6月にUC San Diegoを卒業し、数学・コンピュータ科学の学士号（B.S.）を取得しました。</p>
+    </div>
+  </section>
+  <section id="contact">
+    <h2>連絡先</h2>
+    <div>
+      <a href="https://www.linkedin.com/in/ryo-sakai-667597255/">LinkedIn ↗</a>
+      <a href="https://github.com/ryo2003">GitHub ↗</a>
+      <a href="#top">ページ上部に戻る ↑</a>
+    </div>
+  </section>
+</main>
+</body>
+</html>
